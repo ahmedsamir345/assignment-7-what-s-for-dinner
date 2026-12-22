@@ -1,0 +1,16 @@
+@media (max-width: 992px){
+    .container .hero-img-con{
+        width: 100%;
+        height: 400px;
+    }
+    .container{
+        flex-wrap: wrap;
+        max-width: 95%;
+    }
+    .container .hero-description{
+        width: 100%;
+    }
+    #nutrition-tab-pane div>div{
+        width: 100%;
+    }
+}

@@ -1,0 +1,168 @@
+body{
+    font-family: sans-serif;
+}
+
+/*           Utilities          */
+
+.bg-main{
+    background-color: #FFF9EC;
+}
+.bg-main-two{
+    background-color: #FF6900;
+}
+.text-two{
+    color: #FF6900;
+}
+.text-three{
+    color: #E80007;
+}
+.bg-main-three{
+    background-color: #E80007;
+}
+.text-gray{
+    color: #4A5565;
+}
+.text-light-gray{
+    color: #6A7282;
+}
+.text-blue{
+    color: #2B7FFF;
+}
+.bg-blue{
+    background-color: #DBEAFE;
+}
+.text-green{
+    color: #00A63E;
+}
+.bg-green{
+    background-color: #DCFCE7;
+}
+.text-red{
+    color: #E7000B;
+}
+.bg-red{
+    background-color: #FFE2E2;
+}
+.fs-14{
+    font-size: 14px;
+}
+.w-30{
+    width: 40%;
+}
+.w-70{
+    width: 60%;
+}
+.w-48{
+    width: 47%;
+}
+
+
+
+/*        Nav Bar Css          */
+
+
+
+.navbar .img-con img{
+    width: 35px;
+    height: 35px;
+    padding-top: 2px;
+    padding-left: 2px;
+}
+.navbar .img-con{
+    width: 37px;
+    height: 37px;
+}
+.navbar .fa-utensils , .hero-des-top .fa-solid{
+    width: 48px;
+    height: 48px;
+}
+.navbar-nav .fa-solid:hover{
+    color: #FF6900;
+}
+
+
+
+
+/*        Hero Section Css          */
+
+
+
+
+.hero-img-con .img-abs-top{
+    top: 25px;
+    left: 20px;
+}
+.hero-img-con .img-abs-bottom{
+    bottom: 20px;
+    left: 20px;
+    right: 20px;
+}
+.hero-des-top .fa-solid:hover{
+    background-color: #FFD6A7;
+    cursor: pointer;
+}
+.hero-des-bottom .nav-item .nav-link:hover{
+    color: #364153;
+}
+.hero-des-bottom .nav-item .active{
+    color: #F54900;
+    border-bottom: 2px solid #F54900 !important;
+}
+.tab-pane .ingredients span{
+    width: 24px;
+    height: 24px;
+    border-radius: 12px;
+    background-color: #FF6900;
+    display: flex;
+    justify-content: center;
+    color: white;
+}
+.tab-pane .ingredients p {
+    margin-left: 15px;
+    font-size: 15px;
+}
+.tab-pane .instructions span{
+    width: 48px;
+    height: 48px;
+    border-radius: 15px;
+    background-color: #FF6900;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-weight: bolder;
+    font-size: 20px;
+}
+.tab-pane .instructions p {
+    margin-left: 15px;
+    margin-top: 10px;
+}
+.tab-pane .nutrition{
+    background-color: #F9FAFB;
+}
+.tab-pane .nutrition .fa-solid{
+    width: 40px;
+    height: 40px;
+}
+.tab-content{
+    height: 400px;
+}
+.border-main{
+    border-left: 4px solid #FFB900;
+}
+.hero-description .btn-holder button{
+    background-image: linear-gradient(to right, #FF6600 , #FC3432);
+    border-radius: 12px;
+    margin-block: 30px;
+}
+.hero-description .btn-holder button:hover{
+    background-color: #E90001;
+    transform: scale(1.1);
+    transition: 200ms;
+}
+.hero-section .container{
+    height: 750px;
+}
+.border-red{
+    border-left: 4px solid #FB2C36;
+}

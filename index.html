@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>What's For Dinner</title>
+    <link rel="stylesheet" href="./css/all.css">
+    <link rel="stylesheet" href="./css/bootstrap.min.css">
+    <link rel="stylesheet" href="./css/style.css">
+    <link rel="stylesheet" href="./css/media.css">
+</head>
+<body>
+
+
+<!--     Nav Bar Section     -->
+
+
+
+    <nav class="navbar navbar-expand-lg bg-body-tertiary py-2 shadow">
+  <div class="container px-5">
+    <div class="d-flex mt-2">
+      <i class="fa-solid fa-utensils bg-main-three text-white rounded-5 d-flex align-items-center justify-content-center"></i>
+      <div class="ms-2">
+        <h1 class="fs-4 my-0 fw-bold"> What's For Dinner </h1>
+        <p class="text-gray fs-14">Your daily meal inspiration</p>
+      </div>
+    </div>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+      <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+        <li class="nav-item">
+          <a class="nav-link active me-2" aria-current="page" href="#">
+            <i class="fa-solid fa-bookmark text-gray"></i>
+          </a>
+        </li>
+        <li class="nav-item me-2">
+          <a class="nav-link" href="#">
+            <i class="fa-solid fa-clock-rotate-left text-gray"></i>
+          </a>
+        </li>
+        <li class="nav-item me-2">
+          <a class="nav-link" href="#">
+            <i class="fa-solid fa-gear text-gray"></i>
+          </a>
+        </li>
+      </ul>
+      <div class="img-con rounded-4 bg-main-two">
+        <img src="https://storage.googleapis.com/uxpilot-auth.appspot.com/avatars/avatar-4.jpg" alt="personal image" class="rounded-4">
+      </div>
+    </div>
+  </div>
+</nav>
+
+
+
+<!--     Hero Section     -->
+
+<section class="hero-section bg-main py-5 " id="mealContainer">
+  <!-- <div class="container rounded-4 d-flex shadow px-0 overflow-hidden">
+    <div class="hero-img-con w-30 position-relative">
+      <img src="https://images.unsplash.com/photo-1585032226651-759b368d7246?q=80&w=800&auto=format&fit=crop" alt="Recipe image" class="w-100 h-100">
+      <div class="bg-white position-absolute py-2 px-3 rounded-5 img-abs-top">
+        <i class="fa-solid fa-star text-two"></i>
+        <span class="fs-14 fw-bold"> 4.7</span>
+        <span class="fs-14 text-gray">(389 reviews)</span>
+      </div>
+      <div class="d-flex justify-content-between bg-white position-absolute img-abs-bottom rounded-3 py-4 px-5 text-center">
+        <div>
+          <i class="fa-solid fa-clock text-two fs-4"></i>
+          <p class="fs-14 text-light-gray my-0">Prep Time</p>
+          <p class="fs-14 fw-bold mb-0">20 min</p>
+        </div>
+        <div>
+          <i class="fa-solid fa-fire-burner fs-4 text-three"></i>
+          <p class="fs-14 text-light-gray my-0">Cook Time</p>
+          <p class="fs-14 fw-bold mb-0">30 min</p>
+        </div>
+        <div>
+          <i class="fa-solid fa-users fs-4 text-blue"></i>
+          <p class="fs-14 text-light-gray my-0">Servings</p>
+          <p class="fs-14 fw-bold mb-0">4 people</p>
+        </div>
+      </div>
+    </div>
+    <div class="hero-description w-70 bg-white px-4 pt-4">
+      <div class="d-flex justify-content-between hero-des-top">
+        <div class="">
+          <div class="mb-2">
+            <span class="fs-14 text-green bg-green px-3 py-2 rounded-5">Easy</span>
+            <span class="fs-14 text-blue bg-blue px-3 py-2 rounded-5">Italian</span>
+          </div>
+          <h2 class="fw-bolder fs-1">Creamy Spaghetti Carbonara</h2>
+          <p class="text-gray">A classic Italian pasta dish with eggs, cheese, and pancetta</p>
+        </div>
+        <div class=" pe-4 pt-4 ">
+          <i class="fa-solid fa-bookmark text-two bg-main pt-3 rounded-3 me-2"></i>
+          <i class="fa-solid fa-share-nodes text-two bg-main pt-3 rounded-3"></i>
+        </div>
+      </div>
+      <div class="hero-des-bottom">
+
+       <ul class="nav nav-tabs justify-content-around pb-3" id="myTab" role="tablist">
+  <li class="nav-item" role="presentation">
+    <button class="nav-link active border-0 text-light-gray" id="ingredients-tab" data-bs-toggle="tab" data-bs-target="#ingredients-tab-pane" type="button" role="tab" aria-controls="ingredients-tab-pane" aria-selected="true"><i class="fa-solid fa-list-check"></i>Ingredients</button>
+  </li>
+  <li class="nav-item" role="presentation">
+    <button class="nav-link border-0 text-light-gray" id="instructions-tab" data-bs-toggle="tab" data-bs-target="#instructions-tab-pane" type="button" role="tab" aria-controls="instructions-tab-pane" aria-selected="false"><i class="fa-solid fa-book-open"></i>Instructions</button>
+  </li>
+  <li class="nav-item" role="presentation">
+    <button class="nav-link border-0 text-light-gray" id="nutrition-tab" data-bs-toggle="tab" data-bs-target="#nutrition-tab-pane" type="button" role="tab" aria-controls="nutrition-tab-pane" aria-selected="false"><i class="fa-solid fa-chart-pie"></i>Nutrition</button>
+  </li>
+  <li class="nav-item" role="presentation">
+    <button class="nav-link border-0 text-light-gray" id="chef-tab" data-bs-toggle="tab" data-bs-target="#chef-tab-pane" type="button" role="tab" aria-controls="chef-tab-pane" aria-selected="false"><i class="fa-solid fa-lightbulb"></i>Chef's Tips</button>
+  </li>
+</ul>
+<div class="tab-content border-bottom" id="myTabContent">
+  <div class="tab-pane fade show active  my-4 rounded-4 p-4 overflow-scroll bg-main" id="ingredients-tab-pane" role="tabpanel" aria-labelledby="ingredients-tab" tabindex="0">
+    <div class="ingredients d-flex">
+      <span>1</span>
+      <p>2 tablespoons green curry paste</p>
+    </div>
+    <div class="ingredients d-flex">
+      <span>2</span>
+      <p>400ml coconut milk</p>
+    </div>
+  </div>
+  <div class="tab-pane fade p-4 overflow-scroll  my-4" id="instructions-tab-pane" role="tabpanel" aria-labelledby="instructions-tab" tabindex="0">
+    <div class="instructions d-flex">
+      <span>1</span>
+      <p>Heat a large pot or wok over medium heat. Add curry paste and cook for 1 minute until fragrant.</p>
+    </div>
+    <div class="instructions d-flex">
+      <span>2</span>
+      <p>Heat a large pot or wok over medium heat. Add curry paste and cook for 1 minute until fragrant.</p>
+    </div>
+  </div>
+  <div class="tab-pane fade " id="nutrition-tab-pane" role="tabpanel" aria-labelledby="nutrition-tab" tabindex="0">
+    <div class="d-flex justify-content-between flex-wrap">
+    <div class="d-flex justify-content-between flex-nowrap w-48 nutrition rounded-4 p-3 mt-4">
+      <div class="d-flex">
+        <i class="fa-solid fa-fire rounded-3 d-flex justify-content-center align-items-center bg-main text-two"></i>
+        <span class="ms-3 mt-2">Calories</span>
+      </div>
+      <span class="fw-bolder mt-2 fs-5">380 kcal</span>
+    </div>
+    <div class="d-flex justify-content-between flex-nowrap w-48 nutrition rounded-4 p-3 mt-4">
+      <div class="d-flex">
+        <i class="fa-solid fa-dumbbell rounded-3 d-flex justify-content-center align-items-center bg-blue text-blue"></i>
+        <span class="ms-3 mt-2">Protein</span>
+      </div>
+      <span class="fw-bolder mt-2 fs-5">380 kcal</span>
+    </div>
+    <div class="d-flex justify-content-between flex-nowrap w-48 nutrition rounded-4 p-3 mt-4">
+      <div class="d-flex">
+        <i class="fa-solid fa-wheat-awn rounded-3 d-flex justify-content-center align-items-center bg-main text-two"></i>
+        <span class="ms-3 mt-2">Carbohydrates</span>
+      </div>
+      <span class="fw-bolder mt-2 fs-5">380 kcal</span>
+    </div>
+    <div class="d-flex justify-content-between flex-nowrap w-48 nutrition rounded-4 p-3 mt-4">
+      <div class="d-flex">
+        <i class="fa-solid fa-droplet rounded-3 d-flex justify-content-center align-items-center bg-red text-red"></i>
+        <span class="ms-3 mt-2">Fat</span>
+      </div>
+      <span class="fw-bolder mt-2 fs-5">380 kcal</span>
+    </div>
+    <div class="d-flex justify-content-between flex-nowrap w-48 nutrition rounded-4 p-3 mt-4">
+      <div class="d-flex">
+        <i class="fa-solid fa-seedling rounded-3 d-flex justify-content-center align-items-center bg-green text-green"></i>
+        <span class="ms-3 mt-2">Fiber</span>
+      </div>
+      <span class="fw-bolder mt-2 fs-5">380 kcal</span>
+    </div>
+    <div class="d-flex justify-content-between flex-nowrap w-48 nutrition rounded-4 p-3 mt-4">
+      <div class="d-flex">
+        <i class="fa-solid fa-cube rounded-3 d-flex justify-content-center align-items-center bg-red text-three"></i>
+        <span class="ms-3 mt-2">Sodium</span>
+      </div>
+      <span class="fw-bolder mt-2 fs-5">380 kcal</span>
+    </div>
+    </div>
+  </div>
+  <div class="tab-pane fade" id="chef-tab-pane" role="tabpanel" aria-labelledby="chef-tab" tabindex="0">
+    <div class="d-flex pt-4 pb-3 my-4 px-3 bg-main rounded-4 border-main">
+      <i class="fa-solid fa-circle-check text-two"></i>
+      <p class="ms-2">Don't overcook salmon - it should be slightly pink in the center</p>
+    </div>
+  </div>
+</div>  
+      </div>
+      <div class="btn-holder">
+        <button type="button" class="btn  btn-lg text-white fs-6 " onclick="randomMeal()">
+          <i class="fa-solid fa-arrows-rotate"></i>
+          <span>Try Another Recipe</span>
+        </button>
+      </div>
+    </div>
+  </div> -->
+</section>
+
+
+    <script src="./js/bootstrap.bundle.min.js"></script>
+    <script src="./js/index.js"></script>
+</body>
+</html>
